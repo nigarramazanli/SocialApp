@@ -1,14 +1,3 @@
-/**
- * Firebase konfiqurasiyası
- * 
- * React Native Firebase native SDK istifadə edir, ona görə də konfiqurasiya
- * fayllar vasitəsilə avtomatik yüklənir:
- * - Android: android/app/google-services.json
- * - iOS: ios/GoogleService-Info.plist
- * 
- * Firebase Console-da yaratdığınız proyektdən bu faylları endirin.
- */
-
 import auth from '@react-native-firebase/auth';
 import firestore from '@react-native-firebase/firestore';
 import storage from '@react-native-firebase/storage';
